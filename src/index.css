@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Arial", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Arial", serif;
+  --font-mono: "Arial", monospace;
+
+  --color-primary: #C22E0D; /* Lechon Red from Logo */
+  --color-secondary: #f5f5f0; /* Warm off-white */
+  --color-accent: #C22E0D; /* Matching Red */
+  --color-ink: #1a1a1a;
+}
+
+@layer base {
+  body {
+    @apply bg-secondary text-ink font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-sans;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.card-shadow {
+  @apply shadow-[0_4px_20px_rgba(0,0,0,0.05)];
+}
+

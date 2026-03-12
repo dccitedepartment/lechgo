@@ -1,0 +1,7 @@
+{
+  "name": "LechGo",
+  "description": "AI-enhanced digital platform modernizing the traditional lechon industry in Mindanao with demand forecasting, smart pricing, and vendor assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
